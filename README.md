@@ -6,13 +6,6 @@
   <img src="https://komarev.com/ghpvc/?username=luizamfsantos&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
-<br>
-
-- Currently working on: some projects not yet ready to see the light of day. Don't fret, I got a lot of open repositories for you to dig.
-- I would appreciate any feedback on my repos.
-
-<br>
-
 ### Highlighted Projects
 
 **[or-experiments-template](https://github.com/luizamfsantos/or-experiments-template)** — Scaffold for optimization-research group projects · *Last worked on: August 2026*
